@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juman Deep Bharati - Creative Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+    
+    <!-- Google Fonts for comic/hand-drawn style -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Indie+Flower&family=Shadows+Into+Light&family=Patrick+Hand&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated doodles background -->
+    <div class="doodle-container">
+        <div class="doodle doodle-1">✨</div>
+        <div class="doodle doodle-2">📷</div>
+        <div class="doodle doodle-3">🎨</div>
+        <div class="doodle doodle-4">✏️</div>
+        <div class="doodle doodle-5">⭐</div>
+        <div class="doodle doodle-6">💡</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sketch-nav">
+        <div class="nav-container">
+            <div class="logo">JDB</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <div class="sketch-frame">
+                <div class="avatar-sketch">
+                    <svg viewBox="0 0 200 200" class="avatar-svg">
+                        <!-- Simple sketchy portrait -->
+                        <circle cx="100" cy="100" r="80" fill="#fff" stroke="#000" stroke-width="3" class="sketch-line"/>
+                        <circle cx="75" cy="85" r="8" fill="#000" class="eye"/>
+                        <circle cx="125" cy="85" r="8" fill="#000" class="eye"/>
+                        <path d="M 70 110 Q 100 130 130 110" stroke="#000" stroke-width="3" fill="none" class="sketch-line smile"/>
+                        <path d="M 60 70 Q 75 65 85 70" stroke="#000" stroke-width="2" fill="none" class="sketch-line"/>
+                        <path d="M 115 70 Q 125 65 140 70" stroke="#000" stroke-width="2" fill="none" class="sketch-line"/>
+                    </svg>
+                </div>
+            </div>
+            
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="line-1">Hey! I'm</span>
+                    <span class="line-2">Juman Deep Bharati</span>
+                </h1>
+                <p class="hero-subtitle typewriter">Artist • Photographer • Designer</p>
+                
+                <div class="sticky-note">
+                    <p>"Creating art is like capturing moments in a web of imagination"</p>
+                    <div class="pin"></div>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn-sketch btn-primary">View My Work</a>
+                    <a href="#contact" class="btn-sketch btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Animated scribbles -->
+        <svg class="scribble scribble-1" viewBox="0 0 100 100">
+            <path d="M 10 50 Q 30 20 50 50 T 90 50" stroke="#ff6b6b" stroke-width="2" fill="none" class="animated-line"/>
+        </svg>
+        <svg class="scribble scribble-2" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="30" stroke="#4ecdc4" stroke-width="2" fill="none" class="animated-circle"/>
+        </svg>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-text">About Me</span>
+                <svg class="title-underline" viewBox="0 0 200 10">
+                    <path d="M 0 5 Q 50 0 100 5 T 200 5" stroke="#000" stroke-width="2" fill="none"/>
+                </svg>
+            </h2>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="notebook-paper">
+                        <div class="paper-lines"></div>
+                        <p class="about-paragraph">
+                            <span class="dropcap">H</span>ello! I'm Juman Deep Bharati, a young creative who sees the world through a lens of art, photography, and design. Like Peter Parker documenting his adventures, I capture moments and transform them into visual stories.
+                        </p>
+                        <p class="about-paragraph">
+                            My work blends traditional art techniques with modern digital design, creating a unique style that's both nostalgic and contemporary. Whether I'm sketching in my notebook, capturing the perfect shot, or designing digital experiences, I'm always exploring new ways to express creativity.
+                        </p>
+                        <p class="about-paragraph">
+                            When I'm not creating, you'll find me exploring the city with my camera, doodling in coffee shops, or experimenting with new artistic techniques. Every project is an adventure, and I'm always ready for the next creative challenge!
+                        </p>
+                        
+                        <div class="doodle-arrow">
+                            <svg viewBox="0 0 100 50">
+                                <path d="M 10 25 L 70 25 L 60 15 M 70 25 L 60 35" stroke="#ff6b6b" stroke-width="2" fill="none"/>
+                            </svg>
+                            <span>Let's create something amazing!</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-doodles">
+                    <div class="polaroid">
+                        <div class="polaroid-img">
+                            <svg viewBox="0 0 200 200">
+                                <rect x="20" y="20" width="160" height="120" fill="#f0f0f0" stroke="#000" stroke-width="2"/>
+                                <circle cx="100" cy="80" r="30" fill="#ffd93d" stroke="#000" stroke-width="2"/>
+                                <path d="M 50 100 L 70 80 L 90 100 L 110 70 L 130 90 L 150 80" stroke="#6bcf7f" stroke-width="3" fill="none"/>
+                            </svg>
+                        </div>
+                        <p>Capturing moments ✨</p>
+                    </div>
+                    
+                    <div class="sketch-badge">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="40" fill="#ff6b6b" stroke="#000" stroke-width="2"/>
+                            <text x="50" y="60" text-anchor="middle" fill="#fff" font-size="30" font-family="Permanent Marker">JDB</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-text">My Work</span>
+                <svg class="title-underline" viewBox="0 0 200 10">
+                    <path d="M 0 5 Q 50 0 100 5 T 200 5" stroke="#000" stroke-width="2" fill="none"/>
+                </svg>
+            </h2>
+            
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="art">Art</button>
+                <button class="filter-btn" data-filter="photography">Photography</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item" data-category="art">
+                    <div class="portfolio-card">
+                        <div class="card-sketch">
+                            <svg viewBox="0 0 300 200">
+                                <rect x="10" y="10" width="280" height="180" fill="#ffd93d" stroke="#000" stroke-width="3"/>
+                                <circle cx="150" cy="100" r="50" fill="#ff6b6b" stroke="#000" stroke-width="2"/>
+                                <path d="M 50 150 Q 150 50 250 150" stroke="#4ecdc4" stroke-width="3" fill="none"/>
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <h3>Abstract Dreams</h3>
+                            <p>Digital Art • 2024</p>
+                            <div class="card-tags">
+                                <span class="tag">Abstract</span>
+                                <span class="tag">Colorful</span>
+                            </div>
+                        </div>
+                        <div class="camera-flash"></div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item" data-category="photography">
+                    <div class="portfolio-card">
+                        <div class="card-sketch">
+                            <svg viewBox="0 0 300 200">
+                                <rect x="10" y="10" width="280" height="180" fill="#e8f4f8" stroke="#000" stroke-width="3"/>
+                                <circle cx="150" cy="60" r="30" fill="#ffd93d" stroke="#000" stroke-width="2"/>
+                                <rect x="50" y="120" width="60" height="70" fill="#8b5a3c" stroke="#000" stroke-width="2"/>
+                                <rect x="190" y="120" width="60" height="70" fill="#8b5a3c" stroke="#000" stroke-width="2"/>
+                                <path d="M 50 150 L 110 120 L 190 120 L 250 150" fill="#6bcf7f" stroke="#000" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <h3>Urban Landscapes</h3>
+                            <p>Photography • 2024</p>
+                            <div class="card-tags">
+                                <span class="tag">Urban</span>
+                                <span class="tag">Nature</span>
+                            </div>
+                        </div>
+                        <div class="camera-flash"></div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-card">
+                        <div class="card-sketch">
+                            <svg viewBox="0 0 300 200">
+                                <rect x="10" y="10" width="280" height="180" fill="#fff" stroke="#000" stroke-width="3"/>
+                                <text x="150" y="80" text-anchor="middle" font-size="40" font-family="Permanent Marker" fill="#000">JDB</text>
+                                <text x="150" y="120" text-anchor="middle" font-size="16" font-family="Indie Flower" fill="#666">Creative Studio</text>
+                                <circle cx="150" cy="150" r="20" fill="#ff6b6b" stroke="#000" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <h3>Brand Identity</h3>
+                            <p>Design • 2024</p>
+                            <div class="card-tags">
+                                <span class="tag">Branding</span>
+                                <span class="tag">Logo</span>
+                            </div>
+                        </div>
+                        <div class="camera-flash"></div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item" data-category="art">
+                    <div class="portfolio-card">
+                        <div class="card-sketch">
+                            <svg viewBox="0 0 300 200">
+                                <rect x="10" y="10" width="280" height="180" fill="#ffe5e5" stroke="#000" stroke-width="3"/>
+                                <path d="M 50 100 Q 100 50 150 100 T 250 100" stroke="#ff6b6b" stroke-width="4" fill="none"/>
+                                <circle cx="80" cy="80" r="15" fill="#4ecdc4" stroke="#000" stroke-width="2"/>
+                                <circle cx="220" cy="80" r="15" fill="#ffd93d" stroke="#000" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <h3>Doodle Series</h3>
+                            <p>Illustration • 2024</p>
+                            <div class="card-tags">
+                                <span class="tag">Doodles</span>
+                                <span class="tag">Fun</span>
+                            </div>
+                        </div>
+                        <div class="camera-flash"></div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item" data-category="photography">
+                    <div class="portfolio-card">
+                        <div class="card-sketch">
+                            <svg viewBox="0 0 300 200">
+                                <rect x="10" y="10" width="280" height="180" fill="#2c3e50" stroke="#000" stroke-width="3"/>
+                                <circle cx="150" cy="100" r="60" fill="#ffd93d" stroke="#000" stroke-width="2" opacity="0.3"/>
+                                <rect x="50" y="140" width="200" height="50" fill="#34495e" stroke="#000" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <h3>Night Stories</h3>
+                            <p>Photography • 2024</p>
+                            <div class="card-tags">
+                                <span class="tag">Night</span>
+                                <span class="tag">Moody</span>
+                            </div>
+                        </div>
+                        <div class="camera-flash"></div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-card">
+                        <div class="card-sketch">
+                            <svg viewBox="0 0 300 200">
+                                <rect x="10" y="10" width="280" height="180" fill="#f8f9fa" stroke="#000" stroke-width="3"/>
+                                <rect x="40" y="40" width="100" height="120" fill="#4ecdc4" stroke="#000" stroke-width="2"/>
+                                <rect x="160" y="40" width="100" height="120" fill="#ff6b6b" stroke="#000" stroke-width="2"/>
+                                <circle cx="90" cy="100" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+                                <circle cx="210" cy="100" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="card-info">
+                            <h3>UI Concepts</h3>
+                            <p>Design • 2024</p>
+                            <div class="card-tags">
+                                <span class="tag">UI/UX</span>
+                                <span class="tag">Web</span>
+                            </div>
+                        </div>
+                        <div class="camera-flash"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-text">Skills & Tools</span>
+                <svg class="title-underline" viewBox="0 0 200 10">
+                    <path d="M 0 5 Q 50 0 100 5 T 200 5" stroke="#000" stroke-width="2" fill="none"/>
+                </svg>
+            </h2>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 100 100">
+                            <rect x="20" y="30" width="60" height="50" fill="#fff" stroke="#000" stroke-width="3"/>
+                            <path d="M 30 50 L 50 70 L 70 40" stroke="#ff6b6b" stroke-width="4" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3>Digital Art</h3>
+                    <p>Illustration, painting, and digital sketching</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="30" fill="#fff" stroke="#000" stroke-width="3"/>
+                            <circle cx="50" cy="50" r="15" fill="#4ecdc4" stroke="#000" stroke-width="2"/>
+                            <rect x="45" y="15" width="10" height="15" fill="#000"/>
+                        </svg>
+                    </div>
+                    <h3>Photography</h3>
+                    <p>Portrait, landscape, and street photography</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 100 100">
+                            <rect x="25" y="25" width="50" height="50" fill="#fff" stroke="#000" stroke-width="3"/>
+                            <line x1="35" y1="40" x2="65" y2="40" stroke="#ffd93d" stroke-width="3"/>
+                            <line x1="35" y1="50" x2="65" y2="50" stroke="#4ecdc4" stroke-width="3"/>
+                            <line x1="35" y1="60" x2="55" y2="60" stroke="#ff6b6b" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <h3>Graphic Design</h3>
+                    <p>Branding, layouts, and visual identity</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 100 100">
+                            <path d="M 30 70 L 30 40 L 50 30 L 70 40 L 70 70 Z" fill="#fff" stroke="#000" stroke-width="3"/>
+                            <rect x="40" y="50" width="10" height="15" fill="#000"/>
+                            <rect x="55" y="50" width="10" height="15" fill="#000"/>
+                        </svg>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>User interfaces and experience design</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 100 100">
+                            <path d="M 50 20 L 80 40 L 70 70 L 30 70 L 20 40 Z" fill="#fff" stroke="#000" stroke-width="3"/>
+                            <circle cx="50" cy="50" r="10" fill="#ff6b6b"/>
+                        </svg>
+                    </div>
+                    <h3>Creative Direction</h3>
+                    <p>Concept development and art direction</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 100 100">
+                            <rect x="30" y="30" width="40" height="40" fill="#fff" stroke="#000" stroke-width="3" transform="rotate(45 50 50)"/>
+                            <circle cx="50" cy="50" r="8" fill="#4ecdc4"/>
+                        </svg>
+                    </div>
+                    <h3>Mixed Media</h3>
+                    <p>Combining traditional and digital techniques</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-text">Let's Connect!</span>
+                <svg class="title-underline" viewBox="0 0 200 10">
+                    <path d="M 0 5 Q 50 0 100 5 T 200 5" stroke="#000" stroke-width="2" fill="none"/>
+                </svg>
+            </h2>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="sticky-note large">
+                        <h3>Get in Touch</h3>
+                        <p>Have a project in mind? Want to collaborate? Or just want to say hi? Drop me a message!</p>
+                        
+                        <div class="contact-links">
+                            <a href="mailto:juman@example.com" class="contact-link">
+                                <svg viewBox="0 0 50 50" width="30" height="30">
+                                    <rect x="5" y="15" width="40" height="25" fill="#fff" stroke="#000" stroke-width="2"/>
+                                    <path d="M 5 15 L 25 30 L 45 15" stroke="#000" stroke-width="2" fill="none"/>
+                                </svg>
+                                <span>juman@example.com</span>
+                            </a>
+                            
+                            <a href="#" class="contact-link">
+                                <svg viewBox="0 0 50 50" width="30" height="30">
+                                    <circle cx="25" cy="25" r="18" fill="#fff" stroke="#000" stroke-width="2"/>
+                                    <path d="M 20 20 L 30 25 L 20 30 Z" fill="#000"/>
+                                </svg>
+                                <span>@jumandeep</span>
+                            </a>
+                            
+                            <a href="#" class="contact-link">
+                                <svg viewBox="0 0 50 50" width="30" height="30">
+                                    <rect x="10" y="10" width="30" height="30" rx="5" fill="#fff" stroke="#000" stroke-width="2"/>
+                                    <circle cx="25" cy="25" r="7" stroke="#000" stroke-width="2" fill="none"/>
+                                    <circle cx="35" cy="15" r="2" fill="#000"/>
+                                </svg>
+                                <span>@juman.creates</span>
+                            </a>
+                        </div>
+                        
+                        <div class="pin"></div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="notebook-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-sketch btn-primary">
+                            Send Message
+                            <svg class="btn-arrow" viewBox="0 0 20 20" width="20" height="20">
+                                <path d="M 5 10 L 15 10 M 12 7 L 15 10 L 12 13" stroke="currentColor" stroke-width="2" fill="none"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">© 2024 Juman Deep Bharati. Made with ❤️ and lots of doodles.</p>
+                <div class="footer-doodle">
+                    <svg viewBox="0 0 100 20">
+                        <path d="M 0 10 Q 25 5 50 10 T 100 10" stroke="#000" stroke-width="2" fill="none"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="portfolio.js"></script>
+</body>
+</html>
